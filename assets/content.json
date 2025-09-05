@@ -1,0 +1,152 @@
+{
+  "site": {
+    "bakeryName": "Sweet Crumbs",
+    "tagline": "Baked Fresh Daily",
+    "logo": "assets/images/logo.png"
+  },
+  "hero": {
+    "title": "Whisking Joy, One Batch at a Time",
+    "subtitle": "Artisan breads, cakes, and pastries made each morning with love and finest ingredients.",
+    "background": "assets/images/hero-bakery.jpg"
+  },
+  "highlights": [
+    {
+      "icon": "assets/images/icon-fresh.png",
+      "title": "Fresh Daily",
+      "text": "Everything baked in-house every morning using traditional methods and premium ingredients."
+    },
+    {
+      "icon": "assets/images/icon-family.png",
+      "title": "Family Recipes",
+      "text": "Time-tested recipes handed down through generations and perfected with love."
+    },
+    {
+      "icon": "assets/images/icon-local.png",
+      "title": "Local Ingredients",
+      "text": "We partner with local farms and mills to bring you the freshest, highest-quality ingredients."
+    }
+  ],
+  "gallery": [
+    "assets/images/gallery-croissants.jpg",
+    "assets/images/gallery-cakes.jpg",
+    "assets/images/gallery-bread-loaves.jpg",
+    "assets/images/gallery-pastries.jpg",
+    "assets/images/gallery-cookies.jpg",
+    "assets/images/gallery-muffins.jpg"
+  ],
+  "menu": {
+    "sections": [
+      {
+        "name": "Signature Cakes",
+        "items": [
+          {
+            "name": "Chocolate Truffle Delight",
+            "price": "₹700",
+            "image": "assets/images/cake-chocolate-truffle.jpg"
+          },
+          {
+            "name": "Classic Red Velvet",
+            "price": "₹750",
+            "image": "assets/images/cake-red-velvet.jpg"
+          },
+          {
+            "name": "Lemon Blueberry Cake",
+            "price": "₹650",
+            "image": "assets/images/cake-lemon-blueberry.jpg"
+          },
+          {
+            "name": "Tiramisu Dream",
+            "price": "₹800",
+            "image": "assets/images/cake-tiramisu.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Fresh Pastries",
+        "items": [
+          {
+            "name": "Butter Croissant",
+            "price": "₹120",
+            "image": "assets/images/pastry-croissant.jpg"
+          },
+          {
+            "name": "Chocolate Éclair",
+            "price": "₹150",
+            "image": "assets/images/pastry-eclair.jpg"
+          },
+          {
+            "name": "Apple Danish",
+            "price": "₹140",
+            "image": "assets/images/pastry-apple-danish.jpg"
+          },
+          {
+            "name": "Cinnamon Roll",
+            "price": "₹130",
+            "image": "assets/images/pastry-cinnamon-roll.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Artisan Breads",
+        "items": [
+          {
+            "name": "Sourdough Loaf",
+            "price": "₹180",
+            "image": "assets/images/bread-sourdough.jpg"
+          },
+          {
+            "name": "Multigrain Sandwich",
+            "price": "₹160",
+            "image": "assets/images/bread-multigrain.jpg"
+          },
+          {
+            "name": "French Baguette",
+            "price": "₹200",
+            "image": "assets/images/bread-baguette.jpg"
+          },
+          {
+            "name": "Whole Wheat Loaf",
+            "price": "₹140",
+            "image": "assets/images/bread-whole-wheat.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "ownerName": "Eashan Gupta",
+    "ownerPhoto": "assets/images/owner-eashan.jpg",
+    "story": "Our little bakery started with a big dream: to make mornings sweeter for everyone in our community. What began as a passion for baking in our home kitchen has blossomed into Sweet Crumbs, where every item is crafted with love, patience, and the finest ingredients. We believe that great baking brings people together, creates memories, and adds a touch of sweetness to everyday life.",
+    "address": "123 Baker Street, Lashkar, Gwalior, Madhya Pradesh 474001",
+    "hours": "Monday–Sunday: 8:00 AM – 8:00 PM",
+    "phone": "+91 98765 43210",
+    "email": "hello@sweetcrumbs.in"
+  },
+  "testimonials": [
+    {
+      "quote": "The best croissants in town! Flaky, buttery, and absolutely divine. I stop by every morning for my coffee and croissant fix.",
+      "author": "Ayesha Khan"
+    },
+    {
+      "quote": "The red velvet cake for my daughter's birthday was absolutely perfect. Everyone couldn't stop talking about how delicious it was!",
+      "author": "Rahul Malhotra"
+    },
+    {
+      "quote": "Love the warm, family atmosphere and the incredible smell of fresh bread. The sourdough is my absolute favorite!",
+      "author": "Priya Sharma"
+    },
+    {
+      "quote": "Sweet Crumbs has become our go-to for all special occasions. The quality and taste are consistently outstanding.",
+      "author": "Vikram Patel"
+    }
+  ],
+  "contact": {
+    "mapImage": "assets/images/map-gwalior-location.jpg",
+    "cta": "Drop by our cozy bakery or reach out to say hello! We'd love to meet you and share our passion for fresh, delicious baked goods."
+  },
+  "social": {
+    "instagram": "#",
+    "facebook": "#",
+    "whatsapp": "#"
+  }
+}

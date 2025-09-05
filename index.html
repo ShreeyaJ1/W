@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs - Artisan Bakery</title>
+    <meta name="description" content="Fresh baked goods daily - artisan breads, cakes, and pastries made with love">
+    
+    <!-- Local Styles -->
+    <link rel="stylesheet" href="assets/styles.css">
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" href="assets/fonts/CuteSans.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+    <!-- EDIT HERE: Header navigation -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img id="site-logo" src="" alt="Sweet Crumbs Bakery Logo" width="60" height="60">
+                    <span id="site-name" class="logo-text">Sweet Crumbs</span>
+                </div>
+                
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#menu" class="nav-link">Menu</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- EDIT HERE: Hero Section -->
+        <section id="home" class="hero" role="banner">
+            <div class="hero-background">
+                <img id="hero-bg" src="" alt="" class="hero-bg-image">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <h1 id="hero-title" class="hero-title">Whisking Joy, One Batch at a Time</h1>
+                    <p id="hero-subtitle" class="hero-subtitle">Artisan breads, cakes, and pastries made each morning.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: Highlights Section -->
+        <section class="highlights">
+            <div class="container">
+                <div id="highlights-grid" class="highlights-grid">
+                    <!-- Highlights will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title">Our Creations</h2>
+                <div id="gallery-grid" class="gallery-grid">
+                    <!-- Gallery images will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: Menu Section -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="section-title">Fresh Daily Menu</h2>
+                <div id="menu-sections" class="menu-sections">
+                    <!-- Menu sections will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img id="owner-photo" src="" alt="Owner photo" class="owner-photo">
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">Our Story</h2>
+                        <p id="about-story" class="about-story"></p>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <strong>Address:</strong>
+                                <span id="contact-address"></span>
+                                <button id="copy-address" class="copy-btn" aria-label="Copy address to clipboard">📋</button>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Hours:</strong>
+                                <span id="contact-hours"></span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Phone:</strong>
+                                <a id="contact-phone" href="" class="contact-link"></a>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Email:</strong>
+                                <a id="contact-email" href="" class="contact-link"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div id="testimonials-container" class="testimonials-container">
+                    <!-- Testimonials will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EDIT HERE: Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-text">
+                        <h2 class="section-title">Visit Us Today</h2>
+                        <p id="contact-cta" class="contact-cta"></p>
+                        <div class="contact-details">
+                            <p><strong id="final-address"></strong></p>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <img id="map-image" src="" alt="Map showing bakery location" class="map-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- EDIT HERE: Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-branding">
+                    <span id="footer-name" class="footer-name"></span>
+                    <span class="footer-year">© 2024</span>
+                </div>
+                <div class="footer-social">
+                    <a id="social-instagram" href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a id="social-facebook" href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a id="social-whatsapp" href="#" class="social-link" aria-label="WhatsApp">💬</a>
+                </div>
+                <div class="footer-note">
+                    Crafted with love & flour ♥
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local JavaScript -->
+    <script src="assets/script.js"></script>
+</body>
+</html>

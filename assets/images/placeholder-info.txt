@@ -1,0 +1,71 @@
+EDIT HERE: Placeholder Images for Sweet Crumbs Bakery
+
+This folder contains placeholder image files that need to be replaced with actual images.
+All images should be high-quality, well-lit photos that represent a professional bakery.
+
+REQUIRED IMAGES:
+=================
+
+Site Branding:
+- logo.png (60x60px recommended, square logo with bakery theme)
+
+Hero Section:
+- hero-bakery.jpg (1920x1080px, wide shot of beautiful baked goods or bakery interior)
+
+Highlight Icons:
+- icon-fresh.png (80x80px, icon representing freshness - wheat, clock, or sunrise)
+- icon-family.png (80x80px, icon representing family - heart, home, or people)
+- icon-local.png (80x80px, icon representing local sourcing - farm, location pin)
+
+Gallery Images (300x300px each, square crop):
+- gallery-croissants.jpg (beautiful croissants display)
+- gallery-cakes.jpg (colorful cake display)
+- gallery-bread-loaves.jpg (artisan bread loaves)
+- gallery-pastries.jpg (variety of pastries)
+- gallery-cookies.jpg (cookies display)
+- gallery-muffins.jpg (fresh muffins)
+
+Menu Item Images (200x200px each, square crop):
+Cakes:
+- cake-chocolate-truffle.jpg
+- cake-red-velvet.jpg
+- cake-lemon-blueberry.jpg
+- cake-tiramisu.jpg
+
+Pastries:
+- pastry-croissant.jpg
+- pastry-eclair.jpg
+- pastry-apple-danish.jpg
+- pastry-cinnamon-roll.jpg
+
+Breads:
+- bread-sourdough.jpg
+- bread-multigrain.jpg
+- bread-baguette.jpg
+- bread-whole-wheat.jpg
+
+About Section:
+- owner-eashan.jpg (300x300px, professional portrait of the baker/owner)
+
+Contact Section:
+- map-gwalior-location.jpg (600x400px, map showing bakery location in Gwalior)
+
+IMAGE GUIDELINES:
+=================
+- Use warm, inviting lighting
+- Ensure all food looks fresh and appetizing
+- Maintain consistent style across all images
+- Images should be optimized for web (under 500KB each)
+- Use descriptive alt text in the HTML
+- Consider using Pexels or Unsplash for high-quality stock photos
+
+RECOMMENDED SEARCH TERMS:
+========================
+- "fresh croissants bakery"
+- "chocolate cake slice"
+- "artisan bread loaves"
+- "bakery interior warm lighting"
+- "baker portrait professional"
+- "pastry display case"
+
+Replace this file with actual images when ready to launch!
